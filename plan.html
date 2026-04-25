@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Socket</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="plans-page">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand fw-bold" href="#Home"><h1>Smart Socket</h1></a>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav gap-lg-4 text-center">
+        <li class="nav-item">
+          <a class="nav_link active" href="./Private_Pages.html #Home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #About">About System</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #Charts">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #Devices">Devices</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #Plans">Solar Plans</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #Services">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #Q_A">How it works</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./Private_Pages.html #Add_Device">Add Device</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link active" href="#Contact">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav_link" href="./index.html"><i class="fa-solid fa-right-from-bracket"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="premium-layout">
+<div class="container text-center mb-5">
+<h1 class="display-4 fw-bold">Select Your Pro Plan</h1>
+<p class="text-muted">Smart control, less waste, better performance.</p>
+</div>
+
+<div class="plan-glass-card">
+<div class="plan-icon"><i class="bi bi-cpu"></i></div>
+
+<h2 class="fw-bold">Pro Max</h2>
+
+<div class="plan-price">
+<span class="currency">$</span>9.99<span class="period">/monthly</span>
+</div>
+
+<div class="features-grid">
+<div class="feature-item"><i class="bi bi-lightning-charge"></i>Live Control</div>
+<div class="feature-item"><i class="bi bi-shield-check"></i>Smart Guard</div>
+<div class="feature-item"><i class="bi bi-graph-up"></i>AI Reports</div>
+<div class="feature-item"><i class="bi bi-cloud-check"></i>Unlimited Cloud</div>
+</div>
+
+<button class="action-btn" id="openPayment">
+Start Now <i class="bi bi-arrow-right-short fs-4"></i>
+</button>
+</div>
+</section>
+
+<section>
+    <div id="paymentModal" class="payment-modal">
+<div class="modal-content-custom position-relative">
+<span class="close-modal">&times;</span>
+
+<div class="row">
+<div class="col-md-5 border-end border-secondary">
+<h3 class="text-info">Plan Details</h3>
+<p class="text-muted">Pro Max plan selected.</p>
+</div>
+
+<div class="col-md-7">
+<form>
+<input class="payment-input" placeholder="Cardholder Name">
+<input class="payment-input" placeholder="Card Number">
+
+<div class="row">
+<div class="col-6"><input class="payment-input" placeholder="MM/YY"></div>
+<div class="col-6"><input class="payment-input" placeholder="CVV"></div>
+</div>
+
+<button class="confirm-btn">Confirm Subscription</button>
+</form>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<script src="./js/plan.js"></script>
+</body>
+</html>

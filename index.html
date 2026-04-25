@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Socket</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+  <div class="container-fluid">
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <a class="navbar-brand fw-bold" href="#Home">
+      <h1>Smart Socket</h1>
+    </a>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav gap-lg-4 text-center">
+
+        <li class="nav-item">
+          <a class="nav_link active" href="#Home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link" href="#About">About System</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link" href="#Services">Features</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link" href="#Plans">Solar Plans</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link" href="#Q_A">How it works</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link active" href="#Contact">Contact</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link" href="#Login_IN">
+            <i class="fa-solid fa-user-plus"></i>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav_link" href="#" onclick="openLogin()">
+    <i class="fa-solid fa-right-to-bracket"></i>
+</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+<section id="Home">
+  <div class="text_Home">
+    <h1>Control Your Home Smart,<br> Save Energy Smart</h1>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias earum aperiam est
+      <br> laboriosam placeat fuga.
+    </p>
+
+    <div class="Home_button">
+      <button onclick="window.location.href='#Login_IN'">Start Now</button>
+      <button onclick="openSignUp()">Sign Up</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+<div id="overlay" onclick="closeLogin()"></div>
+
+<section id="Login" class="modal">
+  <div class="form_Sign_Up">
+
+    <span class="close" onclick="closeAll()">✖</span>
+
+    <h2 style="text-align:center;">Welcome Back ⚡</h2>
+    <p style="text-align:center;font-size:13px;color:#94a3b8;">
+      Login to control your smart home
+    </p>
+
+    <form id="loginForm">
+
+      <input type="text" placeholder="Email or Phone" required>
+
+      <input type="password" placeholder="Password" required>
+
+      <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:10px;">
+        <label>
+          <input type="checkbox"> Remember Me
+        </label>
+
+    <a href="#" onclick="openForgot(); return false;" style="color:aqua;">
+     Forgot Password?
+    </a>
+      </div>
+
+      <button type="submit">Login ⚡</button>
+
+      <p style="text-align:center;font-size:13px;margin-top:10px;">
+        Don't have an account?
+      <a href="#" onclick="handleSignupClick(event)" style="color:aqua;">
+       Sign Up
+      </a>
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+
+<section id="forgotModal" class="modal">
+
+  <div class="form_Sign_Up">
+
+    <span class="close" onclick="closeAll()">✖</span>
+
+    <h2 style="text-align:center;">Forgot Password 🔐</h2>
+    <p style="text-align:center;font-size:13px;color:#94a3b8;">
+      Enter your email or phone to reset password
+    </p>
+
+    <form>
+
+      <input type="text" placeholder="Email or Phone" required>
+
+      <button type="button" onclick="openReset()">Send Code ⚡</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+<section id="resetModal" class="modal">
+
+  <div class="form_Sign_Up">
+
+    <span class="close" onclick="closeAll()">✖</span>
+
+    <h2 style="text-align:center;">Reset Password 🔑</h2>
+    <p style="text-align:center;font-size:13px;color:#94a3b8;">
+      Enter verification code and new password
+    </p>
+
+    <form>
+
+      <input type="text" placeholder="Verification Code" required>
+
+      <input type="password" placeholder="New Password" required>
+
+      <input type="password" placeholder="Confirm Password" required>
+
+      <button type="submit">Reset Password ⚡</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+
+
+<section id="About" class="py-5">
+  <div class="container-fluid">
+
+    <div class="About1 text-center mb-5">
+      <h2>About Us</h2>
+      <h3>____</h3>
+    </div>
+
+    <div class="row align-items-stretch g-4">
+
+      <div class="col-12 col-lg-6">
+        <div class="text_About">
+          <h2>The Future of Energy</h2>
+
+          <p>
+            Welcome to <strong>Smart Socket</strong>, your partner in creating a smarter, safer, and more energy-efficient home.
+            We are dedicated to providing cutting-edge IoT solutions that put the power back in your hands—literally.
+            <br><br>
+            Our system is designed to monitor every watt your home consumes. By integrating smart sensors and solar energy analytics,
+            we help you eliminate phantom loads and reduce electrical risks. Whether you are managing a single apartment or a solar-powered community,
+            our mission is to simplify your life while protecting the planet.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <img
+          src="./imge/Gemini_Generated_Image_2u9wd22u9wd22u9w.png"
+          class="img-fluid w-100 h-100 object-fit-cover"
+          alt="Smart Home Technology">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="Services" class="mt-5">
+
+  <div class="text-center mb-5 Services1">
+    <h2>Full Smart Energy Control Ecosystem</h2>
+    <h3>_________</h3>
+  </div>
+
+  <div class="container cards-container d-flex flex-wrap justify-content-center">
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="device-details">
+          <h3>Real-time Energy Monitoring</h3>
+          <span class="usage">IoT Power Tracking</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Monitor electricity usage of every connected device in real time and analyze consumption patterns.
+      </p>
+    </div>
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-plug-circle-xmark"></i></div>
+        <div class="device-details">
+          <h3>Auto Power Cut System</h3>
+          <span class="usage">Smart Safety Control</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Automatically disconnect unused or high-risk devices to reduce waste and prevent electrical hazards.
+      </p>
+    </div>
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <div class="device-details">
+          <h3>Predictive Maintenance</h3>
+          <span class="usage">AI Diagnostics</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Detect abnormal power behavior and predict device failure before it happens using smart analysis.
+      </p>
+    </div>
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-clapperboard"></i></div>
+        <div class="device-details">
+          <h3>Smart Entertainment</h3>
+          <span class="usage">Multi-device Sync</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Sync TVs, speakers, and media devices across rooms and control them through a single smart system.
+      </p>
+    </div>
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-wifi"></i></div>
+        <div class="device-details">
+          <h3>IoT Device Control</h3>
+          <span class="usage">Remote Access</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Control all smart plugs and appliances remotely using WiFi or GSM connectivity.
+      </p>
+    </div>
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-solar-panel"></i></div>
+        <div class="device-details">
+          <h3>Solar Energy Integration</h3>
+          <span class="usage">Renewable Power Management</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Manage solar energy production and optimize switching between grid and renewable sources.
+      </p>
+    </div>
+
+    <div class="device-card">
+      <div class="device-info">
+        <div class="device-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div class="device-details">
+          <h3>Smart Load Balancing</h3>
+          <span class="usage">Energy Optimization</span>
+        </div>
+      </div>
+      <p style="font-size: 13px; opacity: 0.8;">
+        Automatically distribute power load between devices to avoid overload and reduce electricity consumption.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section class="pricing-section" id="Plans">
+
+  <div class="text-center mb-5 mt-5" id="Property_Purchases1">
+    <h3>Solar Plans</h3>
+    <h2>_____________</h2>
+  </div>
+
+  <div class="pricing-container">
+
+    <div class="plan-card glass-card muted">
+      <h4>Starter</h4>
+      <div class="price">$0<span>/mo</span></div>
+      <ul class="features">
+        <li><span class="check">✔</span> Daily Tracking</li>
+        <li><span class="check">✔</span> 1 Device Support</li>
+        <li class="disabled">✘ AI Predictions</li>
+      </ul>
+      <button class="cta-btn" onclick="window.location.href='#Login_IN'">Get Started</button>
+    </div>
+
+    <div class="plan-card glass-card premium-highlight">
+      <div class="badge">Recommended</div>
+      <h4>Premium Pro</h4>
+      <div class="price">$29<span>/mo</span></div>
+      <ul class="features">
+        <li><span class="check">✔</span> Real-time Analytics</li>
+        <li><span class="check">✔</span> Unlimited Devices</li>
+        <li><span class="check">✔</span> AI Cost Optimization</li>
+      </ul>
+      <button class="cta-btn pulse-glow" onclick="window.location.href='#Login_IN'">Upgrade Now</button>
+    </div>
+
+    <div class="plan-card glass-card enterprise">
+      <h4>Enterprise</h4>
+      <div class="price">$99<span>/mo</span></div>
+      <ul class="features">
+        <li><span class="check">✔</span> Multi-property Sync</li>
+        <li><span class="check">✔</span> 24/7 Priority Support</li>
+        <li><span class="check">✔</span> Full API Access</li>
+      </ul>
+      <button class="cta-btn" onclick="window.location.href='#Login_IN'">Contact Sales</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<section id="Q_A" class="mt-5">
+
+  <div class="text-center mb-5 Q_A1">
+    <h2>Common Questions</h2>
+    <h3>_________</h3>
+  </div>
+
+  <div class="accordion" id="accordionExample">
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+          <h4>How does the smart energy monitoring work?</h4>
+        </button>
+      </h2>
+
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <p>
+            The system connects directly to your home's electrical panel. It uses smart sensors to detect the flow of electricity
+            to each appliance, providing real-time data on consumption and cost.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+          <h4>Does it really turn off unused chargers automatically?</h4>
+        </button>
+      </h2>
+
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <p>
+            Yes. The system detects phantom load and automatically cuts power to reduce waste and overheating risks.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+          <h4>Can I integrate my existing solar panels?</h4>
+        </button>
+      </h2>
+
+      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <p>
+            Yes, it supports solar integration and helps you optimize energy usage based on production and consumption.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFour">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+          <h4>Is the system safe against electrical surges?</h4>
+        </button>
+      </h2>
+
+      <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <p>
+            Yes, it detects surges and short circuits instantly and cuts power to protect devices and users.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<section class="form" id="Login_IN">
+
+  <div class="form9 text-center mb-4">
+    <h2>Start Your Smart Home</h2>
+    <h2>_________</h2>
+  </div>
+
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-lg-6 col-12">
+        <div class="form6">
+
+          <form class="row g-3 needs-validation" id="smartForm">
+
+            <div class="col-12">
+              <label class="form-label">Account Type</label>
+              <select class="form-select" name="accountType" required>
+                <option value="" selected disabled>Select account type</option>
+                <option value="home">Home User</option>
+                <option value="apartment">Apartment Building</option>
+                <option value="business">Business / Office</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-control" name="firstName" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-control" name="lastName" required>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" name="email" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Rooms</label>
+              <input type="number" class="form-control" name="rooms" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Devices Count</label>
+              <input type="number" class="form-control" name="devices" required>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Energy Source</label>
+              <select class="form-select" name="energySource" required>
+                <option value="" selected disabled>Select energy source</option>
+                <option value="grid">Electric Grid Only</option>
+                <option value="solar">Solar Panels</option>
+                <option value="hybrid">Hybrid</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Goal</label>
+              <div class="grid6">
+                <label><input type="radio" name="goal" value="save" required> Save Electricity</label>
+                <label><input type="radio" name="goal" value="automation"> Automation</label>
+                <label><input type="radio" name="goal" value="security"> Security</label>
+                <label><input type="radio" name="goal" value="solar"> Solar</label>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Monthly Bill</label>
+              <input type="number" class="form-control" name="bill" required>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">City</label>
+              <select class="form-select" name="city" required>
+                <option value="" selected disabled>Select city</option>
+                <option value="alexandria">Alexandria</option>
+                <option value="cairo">Cairo</option>
+                <option value="giza">Giza</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Control Level</label>
+              <select class="form-select" name="controlLevel" required>
+                <option value="" selected disabled>Select level</option>
+                <option value="monitor">Monitor</option>
+                <option value="manual">Manual</option>
+                <option value="ai">AI Automation</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <button class="btn btn-custom" type="submit">
+                Activate Smart System ⚡
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-12">
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18..."
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+
+<footer class="footer-command-center" id="Contact">
+
+  <div class="footer_Contact_Us">
+
+    <div class="footer-container">
+
+      <div class="footer-box">
+        <h3>SMART SOCKET</h3>
+        <p>
+          Control your home devices intelligently with our smart socket system.
+          Monitor usage, save energy, and automate your home easily.
+        </p>
+        <span>Smarter Power ⚡</span>
+      </div>
+
+      <div class="footer-box">
+        <form class="footer-form">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <div class="footer-box">
+        <h4>Features</h4>
+        <p>⚡ Real-Time Monitoring</p>
+        <p>🔌 Remote Control</p>
+        <p>🤖 Auto Power Off</p>
+        <p>📊 Usage Insights</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 SMART SOCKET — Control Every Watt</p>
+    </div>
+
+  </div>
+
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/main.js" defer></script>
+<script src="js/devices.js" defer></script>
+<script src="js/dashboard.js" defer></script>
+</body>
+</html>
